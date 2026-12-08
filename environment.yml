@@ -1,0 +1,20 @@
+name: geoai-accra
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - earthengine-api
+  - geemap
+  - geopandas
+  - shapely
+  - rasterio
+  - pyogrio
+  - pandas
+  - numpy
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+  - ipyleaflet
