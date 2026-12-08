@@ -3,9 +3,13 @@
 Seminar project for **M23 AI-Based Ecosystem Services**, TU Dortmund University, Faculty of Spatial Planning (WiSe 2026/27).
 Topic 7: *AI-Driven Assessment of Urban Green Infrastructure and the Urban Heat Island Effect.*
 
+📋 **Topic description (from the lecturer):**
+
+> Examines how machine learning on drone and satellite imagery maps urban green infrastructure and supports heat mitigation. Explains the causes and health effects of urban heat islands and critically assesses whether targeted placement of green interventions outperforms uniform distribution.
+
 👤 Author: Bernard Ofosu
 
-<img src="https://raw.githubusercontent.com/bernardofosu/AI-for-Ecosystem/main/ML_image.png" width="600">
+<img src="ML_image.png" width="600">
 
 *Image: Syracuse University, School of Information Studies.*
 
@@ -80,10 +84,7 @@ SUHI = mean LST of the inner city (at least 50% built-up within 500 m) minus mea
 
 | File or folder | Content |
 |---|---|
-| 📓 `AI_Based_Ecosystem_Services_Seminar_WiSe2026-27_Topic7_UGI_UHI_Accra_Dortmund.ipynb` | Main notebook, final presentation version (local and Google Colab) |
-| 📓 `Machine_Learning_for_Ecosystem_Mapping3_colab.ipynb` | Main notebook, Google Colab version |
-| 📓 `Machine_Learning_for_Ecosystem_Mapping3_cleaned.ipynb` | Main notebook, local version (VS Code or Jupyter) |
-| 🗂️ `old Machine_Learning_for_Ecosystem_Mapping3.ipynb` | Earlier version, kept for reference |
+| 📓 `AI_Based_Ecosystem_Services_Seminar_WiSe2026-27_Topic7_UGI_UHI_Accra_Dortmund.ipynb` | Main notebook, run locally in VS Code. To run it in Google Colab, upload the notebook and your training points to Google Drive and set the path (see Option 3) |
 | 🇬🇭 `Accra/` | Greater Accra study area shapefile |
 | 🇩🇪 `dortmund/` | Dortmund city boundary shapefile |
 | 🏘️ `Innenstadt-Ost shapefile/` | Innenstadt-Ost district boundary |
@@ -92,8 +93,10 @@ SUHI = mean LST of the inner city (at least 50% built-up within 500 m) minus mea
 | ⚙️ `environment.yml` | Conda environment for running locally |
 | 🔑 `GEE_Registration_Guide.md` | How to register a Google Earth Engine project |
 | 🛠️ `Troubleshooting_Notes_GEE_VSCode.md` | Fixes for common Earth Engine and VS Code errors |
-| 🎤 `Topic7 presentation outline.md`, `Topic7_Theory_Sections_5-7.pptx` | Presentation material |
-| 🖼️ `ML_image.png` | Image used in the notebook and the README |
+| 🎤 `Topic7 presentation outline.md`, `Machine_Learning_for_Ecosystem_Mapping_Presentation.pptx` | Presentation material |
+| 📋 `Course Outline/` | Seminar topic sign-up list (PDF and Excel) |
+| 🔗 `Topic7_GitHub_Link_Bernard_Ofosu.pdf` | Links to this repository, the notebook and the presentation outline |
+| 🖼️ `ML_image.png` | Image at the top of this README |
 
 ---
 
@@ -123,7 +126,7 @@ You need two things for every option:
 1. 🔑 **A Google Earth Engine account and your own registered Cloud project** (free for noncommercial and research use). It is needed for all options. See `GEE_Registration_Guide.md`.
 2. 📥 **This repository** on your computer or in Google Drive:
    ```bash
-   git clone https://github.com/bernardofosu/AI-for-Ecosystem.git
+   git clone https://github.com/bernardofosu/AI_Based_Ecosystem_Services_Seminar_WiSe2026-27_Topic7_UGI_UHI_Accra_Dortmund.git
    ```
    Or click **Code > Download ZIP** on GitHub and unzip it.
 
@@ -139,7 +142,7 @@ You need two things for every option:
    earthengine authenticate
    ```
    `earthengine authenticate` opens a browser. Sign in with the Google account registered for Earth Engine. You only do this once.
-3. Open `AI_Based_Ecosystem_Services_Seminar_WiSe2026-27_Topic7_UGI_UHI_Accra_Dortmund.ipynb` in **VS Code** or **Jupyter** and select the `dortmund-climate` environment as the kernel. The local version `Machine_Learning_for_Ecosystem_Mapping3_cleaned.ipynb` can be opened the same way.
+3. Open `AI_Based_Ecosystem_Services_Seminar_WiSe2026-27_Topic7_UGI_UHI_Accra_Dortmund.ipynb` in **VS Code** or **Jupyter** and select the `dortmund-climate` environment as the kernel.
 4. Change the settings in the table **"Change these before running"** below, then run the cells **from the top, in order**.
 
 > ⚠️ Install the geospatial packages (`geopandas`, `pyogrio`, `pyproj`, `rasterio`, `shapely`) **with conda only**. Mixing `pip install` and `conda install` for these packages breaks GDAL and PROJ. See `Troubleshooting_Notes_GEE_VSCode.md` if you get a "PROJ data files" error.
@@ -160,7 +163,7 @@ You need two things for every option:
 
 ### ☁️ Option 3: Google Colab (nothing to install on your computer)
 
-1. **Upload the repository folder to Google Drive**, for example as `MyDrive/AI-for-Ecosystem`. It must contain the `training_points/` folder (`bareland.csv`, `builtup.csv`, `vegetation.csv`, `water.csv`) and the `Accra/` shapefile folder with all its parts (`.shp`, `.shx`, `.dbf`, `.prj`).
+1. **Upload the repository folder to Google Drive**, for example as `MyDrive/AI_Based_Ecosystem_Services_Seminar_WiSe2026-27_Topic7_UGI_UHI_Accra_Dortmund`. It must contain the `training_points/` folder (`bareland.csv`, `builtup.csv`, `vegetation.csv`, `water.csv`) and the `Accra/` shapefile folder with all its parts (`.shp`, `.shx`, `.dbf`, `.prj`).
 2. Open the notebook in Colab: in Drive, right-click it, then **Open with > Google Colaboratory**.
 3. Add a new cell at the very top and run it:
    ```python
@@ -171,7 +174,7 @@ You need two things for every option:
 4. **Skip** the local-only cells: "Set the conda paths", Step 1 (local environment), Step 2's package check, and Step 3a (Google Cloud CLI).
 5. Set the folder path to your Drive folder (see the table below):
    ```python
-   PTS_DIR = "/content/drive/MyDrive/AI-for-Ecosystem"
+   PTS_DIR = "/content/drive/MyDrive/AI_Based_Ecosystem_Services_Seminar_WiSe2026-27_Topic7_UGI_UHI_Accra_Dortmund"
    ```
 6. In Step 3b, sign in before connecting:
    ```python
@@ -179,17 +182,6 @@ You need two things for every option:
    ee.Initialize(project="your-earth-engine-project")
    ```
 7. Run the remaining cells in order.
-
-**Alternative: the ready-made Colab notebook**
-
-1. Upload the project folder to Google Drive as `MyDrive/Machine Learning for Ecosystem Mapping`.
-2. Open `Machine_Learning_for_Ecosystem_Mapping3_colab.ipynb` in Colab.
-3. Run the first cell. It installs `geemap` and connects Google Drive.
-4. Set your own Earth Engine project in the setup cell:
-   ```python
-   PROJECT_ID = "your-earth-engine-project"
-   ```
-5. Run the cells in order.
 
 ---
 
@@ -199,7 +191,7 @@ After cloning, change only these settings. Everything else uses paths relative t
 
 | Setting | Where in the notebook | Change it to |
 |---|---|---|
-| 📂 `PTS_DIR = r"D:\AI for Ecosystem"` | Step 2 | The folder of the repository, e.g. `r"C:\Users\<you>\AI-for-Ecosystem"`, or `"/content/drive/MyDrive/AI-for-Ecosystem"` in Colab |
+| 📂 `PTS_DIR = r"D:\AI_Based_Ecosystem_Services_Seminar_WiSe2026-27_Topic7_UGI_UHI_Accra_Dortmund"` | Step 2 | The folder of the repository, e.g. `r"C:\Users\<you>\AI_Based_Ecosystem_Services_Seminar_WiSe2026-27_Topic7_UGI_UHI_Accra_Dortmund"`, or `"/content/drive/MyDrive/AI_Based_Ecosystem_Services_Seminar_WiSe2026-27_Topic7_UGI_UHI_Accra_Dortmund"` in Colab |
 | ☁️ `PROJECT_ID = "ai-ecosystem-service-2026"` | Step 3b | **Your own** Earth Engine Cloud project ID. The author's project will not work for you |
 | 💾 `SOURCE_ROOT` and `BACKUP_ROOT` | Step 3c (optional) | Your own main and backup project IDs, or leave the cell commented out |
 | 🐍 Environment name `dortmund-climate` | `environment.yml` and Step 1 | Keep it, or rename it in both places |

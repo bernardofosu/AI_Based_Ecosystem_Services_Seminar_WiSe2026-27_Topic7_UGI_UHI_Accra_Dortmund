@@ -72,13 +72,3 @@
 | 🌀 Heat hotspot types (optional) | ✅ | K-means clustering (unsupervised ML) |
 
 ---
-
-## ✏️ Notes and open points
-
-- ⚠️ Wemegah et al. (2020): check whether the UHI value is 5.79 °C or about 4.9 °C (maximum or mean).
-- ⚠️ Explain why our SUHI (+1.4 °C) is smaller than published values: different method, hot dry savanna as the rural reference, dry-season mid-morning images.
-- ⚠️ Borsah et al. (2025): verify the claim on socioeconomic differences in heat vulnerability.
-- 🔎 Search terms for the drone slides: "UAV urban green space mapping deep learning", "drone tree crown segmentation U-Net urban", "UAV thermal imagery urban heat island", "UAV vs Sentinel-2 urban vegetation comparison".
-- 🔎 Search terms for the AI slides: "machine learning urban green infrastructure review", "GeoAI urban heat island review", "explainable machine learning land surface temperature SHAP".
-- ⏳ Slides 15 to 17 and 21 depend on notebook Steps 18 to 21 (not built yet).
-- ⏱️ 24 slides: if too long, merge slides 4 and 7, or 10 and 11.
